@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Discover Abidjan</title>
+    <meta
+      name="description"
+      content="Send a practice enquiry using the demonstration form."
+    />
+    <meta property="og:title" content="Contact | Discover Abidjan" />
+    <meta
+      property="og:description"
+      content="Send a practice enquiry using the demonstration form."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body data-page="contact">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html"
+          ><span class="flag" aria-hidden="true"></span> Discover Abidjan</a
+        >
+        <nav aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="attractions.html">Attractions</a
+          ><a href="favourites.html"
+            >My Places <span class="count" data-count>0</span></a
+          ><a href="about.html">About</a
+          ><a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="wrap section">
+        <h1>Contact us</h1>
+        <p>
+          Have a question about exploring Abidjan? Try our demonstration enquiry
+          form.
+        </p>
+        <form id="contact-form" novalidate>
+          <label for="name">Full name (required)</label
+          ><input
+            id="name"
+            name="name"
+            autocomplete="name"
+            required
+            aria-describedby="name-error"
+          />
+          <p class="error" id="name-error"></p>
+          <label for="email">Email (required)</label
+          ><input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+            aria-describedby="email-error"
+          />
+          <p class="error" id="email-error"></p>
+          <label for="message">Message (required)</label
+          ><textarea
+            id="message"
+            name="message"
+            rows="6"
+            required
+            minlength="10"
+            aria-describedby="message-error"
+          ></textarea>
+          <p class="error" id="message-error"></p>
+          <button type="submit">Validate enquiry</button>
+          <p id="form-status" role="status"></p>
+          <p>
+            This is a front-end demonstration. No message is transmitted or
+            stored.
+          </p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <strong>Discover Abidjan</strong>
+        <p>Explore Côte d’Ivoire with curiosity and respect.</p>
+        <p>Educational city guide · CPU4104-20C · 2026</p>
+        <a href="about.html#credits">Image credits</a>
+      </div>
+    </footer>
+    <p id="announcement" class="sr-only" role="status"></p>
+  </body>
+</html>
