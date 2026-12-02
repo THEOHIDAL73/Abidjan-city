@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home | Discover Abidjan</title>
+    <meta
+      name="description"
+      content="Explore the landmarks, culture and nature of Abidjan."
+    />
+    <meta property="og:title" content="Home | Discover Abidjan" />
+    <meta
+      property="og:description"
+      content="Explore the landmarks, culture and nature of Abidjan."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body data-page="index">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html"
+          ><span class="flag" aria-hidden="true"></span> Discover Abidjan</a
+        >
+        <nav aria-label="Main navigation">
+          <a href="index.html" aria-current="page">Home</a
+          ><a href="attractions.html">Attractions</a
+          ><a href="favourites.html"
+            >My Places <span class="count" data-count>0</span></a
+          ><a href="about.html">About</a><a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero-content">
+          <p class="eyebrow">CÔTE D’IVOIRE · WEST AFRICA</p>
+          <h1>Discover Abidjan</h1>
+          <p>
+            The pearl of West Africa. Explore a city of culture, tropical nature
+            and vibrant neighbourhoods.
+          </p>
+          <a class="button" href="attractions.html">Explore attractions</a>
+        </div>
+      </section>
+      <section class="wrap section">
+        <p class="eyebrow">START YOUR JOURNEY</p>
+        <h2 class="section-title">Featured attractions</h2>
+        <div class="cards">
+          <article class="place" data-id="cathedral" data-category="Landmark">
+            <img
+              src="../media/cathedral.jpg"
+              alt="White cathedral with a towering cross against a blue sky"
+              width="640"
+              height="420"
+              loading="lazy"
+            />
+            <div class="place-body">
+              <span class="category">Landmark</span>
+              <h3>St Paul’s Cathedral</h3>
+              <p class="location">Le Plateau</p>
+              <p>A striking modern cathedral with a monumental cross.</p>
+              <div class="actions">
+                <button
+                  type="button"
+                  class="details-button secondary"
+                  aria-expanded="false"
+                  aria-controls="details-cathedral"
+                >
+                  View details</button
+                ><button type="button" class="save-button" aria-pressed="false">
+                  Add to favourites
+                </button>
+              </div>
+              <div class="details" id="details-cathedral" hidden>
+                <h4>Visitor information</h4>
+                <p>
+                  Admire the distinctive architecture and stained glass. Respect
+                  worship services and dress appropriately.
+                </p>
+              </div>
+            </div>
+          </article>
+          <article class="place" data-id="banco" data-category="Nature">
+            <img
+              src="../media/banco.jpg"
+              alt="Earth path surrounded by dense green forest"
+              width="640"
+              height="420"
+              loading="lazy"
+            />
+            <div class="place-body">
+              <span class="category">Nature</span>
+              <h3>Banco National Park</h3>
+              <p class="location">Attécoubé and surrounding communes</p>
+              <p>Discover tropical rainforest within the urban district.</p>
+              <div class="actions">
+                <button
+                  type="button"
+                  class="details-button secondary"
+                  aria-expanded="false"
+                  aria-controls="details-banco"
+                >
+                  View details</button
+                ><button type="button" class="save-button" aria-pressed="false">
+                  Add to favourites
+                </button>
+              </div>
+              <div class="details" id="details-banco" hidden>
+                <h4>Visitor information</h4>
+                <p>
+                  Explore forest paths with a local guide where available. Bring
+                  water, suitable shoes and insect repellent.
+                </p>
+              </div>
+            </div>
+          </article>
+          <article class="place" data-id="museum" data-category="Museum">
+            <img
+              src="../media/museum.jpg"
+              alt="Entrance of the Museum of Civilisations with its French name"
+              width="640"
+              height="420"
+              loading="lazy"
+            />
+            <div class="place-body">
+              <span class="category">Museum</span>
+              <h3>Museum of Civilisations</h3>
+              <p class="location">Le Plateau</p>
+              <p>Explore the cultural heritage of Côte d’Ivoire.</p>
+              <div class="actions">
+                <button
+                  type="button"
+                  class="details-button secondary"
+                  aria-expanded="false"
+                  aria-controls="details-museum"
+                >
+                  View details</button
+                ><button type="button" class="save-button" aria-pressed="false">
+                  Add to favourites
+                </button>
+              </div>
+              <div class="details" id="details-museum" hidden>
+                <h4>Visitor information</h4>
+                <p>
+                  The collection includes traditional art, masks and sculptures.
+                  Confirm current access before visiting.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p>
+          <a class="button secondary" href="attractions.html"
+            >See all six attractions</a
+          >
+        </p>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <strong>Discover Abidjan</strong>
+        <p>Explore Côte d’Ivoire with curiosity and respect.</p>
+        <p>Educational city guide · CPU4104-20C · 2026</p>
+        <a href="about.html#credits">Image credits</a>
+      </div>
+    </footer>
+    <p id="announcement" class="sr-only" role="status"></p>
+  </body>
+</html>
