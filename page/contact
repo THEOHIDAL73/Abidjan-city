@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Discover Abidjan</title>
+    <meta
+      name="description"
+      content="Send a practice enquiry using the demonstration form."
+    />
+    <meta property="og:title" content="Contact | Discover Abidjan" />
+    <meta
+      property="og:description"
+      content="Send a practice enquiry using the demonstration form."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body data-page="contact">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html"
+          ><span class="flag" aria-hidden="true"></span> Discover Abidjan</a
+        >
+        <nav aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="attractions.html">Attractions</a
+          ><a href="favourites.html"
+            >My Places <span class="count" data-count>0</span></a
+          ><a href="about.html">About</a
+          ><a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="wrap section">
+        <h1>Contact us</h1>
+        <p>
+          Have a question about exploring Abidjan? Try our demonstration enquiry
+          form.
+        </p>
+        <form id="contact-form" novalidate>
+          <label for="name">Full name (required)</label
+          ><input
+            id="name"
+            name="name"
+            autocomplete="name"
+            required
+            aria-describedby="name-error"
+          />
+          <p class="error" id="name-error"></p>
+          <label for="email">Email (required)</label
+          ><input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+            aria-describedby="email-error"
+          />
+          <p class="error" id="email-error"></p>
+          <label for="message">Message (required)</label
+          ><textarea
+            id="message"
+            name="message"
+            rows="6"
+            required
+            minlength="10"
+            aria-describedby="message-error"
+          ></textarea>
+          <p class="error" id="message-error"></p>
+          <button type="submit">Validate enquiry</button>
+          <p id="form-status" role="status"></p>
+          <p>
+            This is a front-end demonstration. No message is transmitted or
+            stored.
+          </p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <strong>Discover Abidjan</strong>
+        <p>Explore Côte d’Ivoire with curiosity and respect.</p>
+        <p>Educational city guide · CPU4104-20C · 2026</p>
+        <a href="about.html#credits">Image credits</a>
+      </div>
+    </footer>
+    <p id="announcement" class="sr-only" role="status"></p>
+  </body>
+</html>
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About the city | Discover Abidjan</title>
+    <meta name="description" content="Learn about Abidjan and its culture." />
+    <meta property="og:title" content="About the city | Discover Abidjan" />
+    <meta
+      property="og:description"
+      content="Learn about Abidjan and its culture."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body data-page="about">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html"
+          ><span class="flag" aria-hidden="true"></span> Discover Abidjan</a
+        >
+        <nav aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="attractions.html">Attractions</a
+          ><a href="favourites.html"
+            >My Places <span class="count" data-count>0</span></a
+          ><a href="about.html" aria-current="page">About</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="wrap section">
+        <h1>About Abidjan</h1>
+        <div class="about-grid">
+          <img
+            src="../media/plateau.jpg"
+            alt="Aerial view of Le Plateau and the lagoon"
+          />
+          <div>
+            <h2>A city shaped by water and culture</h2>
+            <p>
+              Abidjan is a major economic centre of Côte d’Ivoire, situated
+              around the Ébrié Lagoon. It combines busy commercial districts,
+              cultural institutions and green spaces.
+            </p>
+            <p>
+              French is the official language of Côte d’Ivoire. Visitors can
+              experience local cuisine, music and markets alongside modern
+              architecture.
+            </p>
+            <h2>Plan your visit</h2>
+            <p>
+              Check opening arrangements locally, carry water and respect local
+              customs. The currency is the West African CFA franc.
+            </p>
+          </div>
+        </div>
+        <h2 id="credits">Image credits</h2>
+        <p>
+          Photographs supplied for this educational project. Original
+          photographers, source URLs and reuse licences must be confirmed before
+          publication. See the
+          <a href="../IMAGE-CREDITS.md">image attribution register</a>. The
+          supplied sunset skyline is not used because its location is
+          unverified.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <strong>Discover Abidjan</strong>
+        <p>Explore Côte d’Ivoire with curiosity and respect.</p>
+        <p>Educational city guide · CPU4104-20C · 2026</p>
+        <a href="about.html#credits">Image credits</a>
+      </div>
+    </footer>
+    <p id="announcement" class="sr-only" role="status"></p>
+  </body>
+</html>
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Attractions | Discover Abidjan</title>
+    <meta name="description" content="Find six places to visit in Abidjan." />
+    <meta property="og:title" content="Attractions | Discover Abidjan" />
+    <meta
+      property="og:description"
+      content="Find six places to visit in Abidjan."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body data-page="attractions">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html"
+          ><span class="flag" aria-hidden="true"></span> Discover Abidjan</a
+        >
+        <nav aria-label="Main navigation">
+          <a href="index.html">Home</a
+          ><a href="attractions.html" aria-current="page">Attractions</a
+          ><a href="favourites.html"
+            >My Places <span class="count" data-count>0</span></a
+          ><a href="about.html">About</a><a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="wrap section">
+        <p class="eyebrow">EXPLORE THE CITY</p>
+        <h1>Attractions</h1>
+        <p>Find your next favourite place.</p>
+        <div class="filters">
+          <div>
+            <label for="search">Search by name or keyword</label
+            ><input id="search" type="search" placeholder="e.g. rainforest" />
+          </div>
+          <div>
+            <label for="category">Category</label
+            ><select id="category">
+              <option value="all">All categories</option>
+              <option>Landmark</option>
+              <option>Nature</option>
+              <option>Museum</option>
+              <option>Architecture</option>
+              <option>Shopping</option>
+              <option>Park</option>
+            </select>
+          </div>
+          <button id="reset" class="secondary" type="button">
+            Clear filters
+          </button>
+        </div>
+        <p id="results" role="status">6 attractions found</p>
+        <div class="cards">
+          <article class="place" data-id="cathedral" data-category="Landmark">
+            <img
+              src="../media/cathedral.jpg"
+              alt="White cathedral with a towering cross against a blue sky"
+              width="640"
+              height="420"
+              loading="lazy"
+            />
+            <div class="place-body">
+              <span class="category">Landmark</span>
+              <h2>St Paul’s Cathedral</h2>
+              <p class="location">Le Plateau</p>
+              <p>A striking modern cathedral with a monumental cross.</p>
+              <div class="actions">
+                <button
+                  type="button"
+                  class="details-button secondary"
+                  aria-expanded="false"
+                  aria-controls="details-cathedral"
+                >
+                  View details</button
+                ><button type="button" class="save-button" aria-pressed="false">
+                  Add to favourites
+                </button>
+              </div>
+              <div class="details" id="details-cathedral" hidden>
+                <h3>Visitor information</h3>
+                <p>
+                  Admire the distinctive architecture and stained glass. Respect
+                  worship services and dress appropriately.
+                </p>
+              </div>
+            </div>
+          </article>
+          <article class="place" data-id="banco" data-category="Nature">
+            <img
+              src="../media/banco.jpg"
+              alt="Earth path surrounded by dense green forest"
+              width="640"
+              height="420"
+              loading="lazy"
+            />
+            <div class="place-body">
+              <span class="category">Nature</span>
+              <h2>Banco National Park</h2>
+              <p class="location">Attécoubé and surrounding communes</p>
+              <p>Discover tropical rainforest within the urban district.</p>
+              <div class="actions">
+                <button
+                  type="button"
+                  class="details-button secondary"
+                  aria-expanded="false"
+                  aria-controls="details-banco"
+                >
+                  View details</button
+                ><button type="button" class="save-button" aria-pressed="false">
+                  Add to favourites
+                </button>
+              </div>
+              <div class="details" id="details-banco" hidden>
+                <h3>Visitor information</h3>
+                <p>
+                  Explore forest paths with a local guide where available. Bring
+                  water, suitable shoes and insect repellent.
+                </p>
+              </div>
+            </div>
+          </article>
+          <article class="place" data-id="museum" data-category="Museum">
+            <img
+              src="../media/museum.jpg"
+              alt="Entrance of the Museum of Civilisations with its French name"
+              width="640"
+              height="420"
+              loading="lazy"
+            />
+            <div class="place-body">
+              <span class="category">Museum</span>
+              <h2>Museum of Civilisations</h2>
+              <p class="location">Le Plateau</p>
+              <p>Explore the cultural heritage of Côte d’Ivoire.</p>
+              <div class="actions">
+                <button
+                  type="button"
+                  class="details-button secondary"
+                  aria-expanded="false"
+                  aria-controls="details-museum"
+                >
+                  View details</button
+                ><button type="button" class="save-button" aria-pressed="false">
+                  Add to favourites
+                </button>
+              </div>
+              <div class="details" id="details-museum" hidden>
+                <h3>Visitor information</h3>
+                <p>
+                  The collection includes traditional art, masks and sculptures.
+                  Confirm current access before visiting.
+                </p>
+              </div>
+            </div>
+          </article>
+          <article class="place" data-id="plateau" data-category="Architecture">
+            <img
+              src="../media/plateau.jpg"
+              alt="Aerial view of a city district surrounded by lagoon water"
+              width="640"
+              height="420"
+              loading="lazy"
+            />
+            <div class="place-body">
+              <span class="category">Architecture</span>
+              <h2>Le Plateau District</h2>
+              <p class="location">Central Abidjan</p>
+              <p>Discover the commercial centre and lagoon views.</p>
+              <div class="actions">
+                <button
+                  type="button"
+                  class="details-button secondary"
+                  aria-expanded="false"
+                  aria-controls="details-plateau"
+                >
+                  View details</button
+                ><button type="button" class="save-button" aria-pressed="false">
+                  Add to favourites
+                </button>
+              </div>
+              <div class="details" id="details-plateau" hidden>
+                <h3>Visitor information</h3>
+                <p>
+                  Walk through the business district and admire the contrast
+                  between modern buildings and the Ébrié Lagoon.
+                </p>
+              </div>
+            </div>
+          </article>
+          <article class="place" data-id="market" data-category="Shopping">
+            <img
+              src="../media/market.jpg"
+              alt="Busy market stalls with colourful umbrellas and produce"
+              width="640"
+              height="420"
+              loading="lazy"
+            />
+            <div class="place-body">
+              <span class="category">Shopping</span>
+              <h2>Treichville Market</h2>
+              <p class="location">Treichville</p>
+              <p>Experience the colours and energy of local commerce.</p>
+              <div class="actions">
+                <button
+                  type="button"
+                  class="details-button secondary"
+                  aria-expanded="false"
+                  aria-controls="details-market"
+                >
+                  View details</button
+                ><button type="button" class="save-button" aria-pressed="false">
+                  Add to favourites
+                </button>
+              </div>
+              <div class="details" id="details-market" hidden>
+                <h3>Visitor information</h3>
+                <p>
+                  Browse produce, textiles and everyday goods. Ask permission
+                  before photographing vendors.
+                </p>
+              </div>
+            </div>
+          </article>
+          <article class="place" data-id="garden" data-category="Park">
+            <img
+              src="../media/garden.jpg"
+              alt="Straight garden path lined with tall palm trees"
+              width="640"
+              height="420"
+              loading="lazy"
+            />
+            <div class="place-body">
+              <span class="category">Park</span>
+              <h2>Bingerville Botanical Garden</h2>
+              <p class="location">Bingerville, Abidjan District</p>
+              <p>Enjoy a peaceful escape among tropical plants.</p>
+              <div class="actions">
+                <button
+                  type="button"
+                  class="details-button secondary"
+                  aria-expanded="false"
+                  aria-controls="details-garden"
+                >
+                  View details</button
+                ><button type="button" class="save-button" aria-pressed="false">
+                  Add to favourites
+                </button>
+              </div>
+              <div class="details" id="details-garden" hidden>
+                <h3>Visitor information</h3>
+                <p>
+                  Explore palm-lined paths and green spaces. Check local access
+                  arrangements before travelling.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p id="empty" hidden>No attractions match your search.</p>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <strong>Discover Abidjan</strong>
+        <p>Explore Côte d’Ivoire with curiosity and respect.</p>
+        <p>Educational city guide · CPU4104-20C · 2026</p>
+        <a href="about.html#credits">Image credits</a>
+      </div>
+    </footer>
+    <p id="announcement" class="sr-only" role="status"></p>
+  </body>
+</html>
