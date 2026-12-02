@@ -1,0 +1,83 @@
+'use strict';
+// Store only attraction identifiers, not personal information.
+const storageKey = 'abidjan-favourites';
+const validIds = ['cathedral','banco','museum','plateau','market','garden'];
+let saved = [];
+try {
+  const stored = JSON.parse(localStorage.getItem(storageKey) || '[]');
+  if (Array.isArray(stored)) saved = [...new Set(stored.filter(id => validIds.includes(id)))];
+} catch (error) { console.warn('Saved places unavailable.'); }
+const cards = [...document.querySelectorAll('.place')];
+const isFavourites = document.body.dataset.page === 'favourites';
+const announcement = document.querySelector('#announcement');
+function updateFavourites() {
+  document.querySelectorAll('[data-count]').forEach(el => el.textContent = saved.length);
+  cards.forEach(card => {
+    const active = saved.includes(card.dataset.id);
+    const button = card.querySelector('.save-button');
+    button.textContent = active ? 'Remove favourite' : 'Add to favourites';
+    button.setAttribute('aria-pressed', String(active));
+    if (isFavourites) card.hidden = !active;
+  });
+  if (isFavourites) document.querySelector('#empty').hidden = saved.length !== 0;
+}
+cards.forEach(card => {
+  card.querySelector('.save-button').addEventListener('click', () => {
+    const id = card.dataset.id;
+    const removing = saved.includes(id);
+    saved = removing ? saved.filter(item => item !== id) : [...saved,id];
+    let persisted = true;
+    try { localStorage.setItem(storageKey, JSON.stringify(saved)); } catch (error) { persisted = false; }
+    updateFavourites();
+    announcement.textContent = `${card.querySelector('h2, h3').textContent} ${removing ? 'removed' : 'saved'}. ${saved.length} saved places.` + (persisted ? '' : ' Storage unavailable; changes last only on this page.');
+    if (isFavourites && removing) {
+      const next = cards.find(item => !item.hidden);
+      if (next) next.querySelector('.save-button').focus();
+      else document.querySelector('#empty a').focus();
+    }
+  });
+  const button = card.querySelector('.details-button');
+  const details = card.querySelector('.details');
+  button.addEventListener('click', () => {
+    details.hidden = !details.hidden;
+    button.setAttribute('aria-expanded', String(!details.hidden));
+    button.textContent = details.hidden ? 'View details' : 'Hide details';
+  });
+});
+updateFavourites();
+// Combine keyword search and category selection.
+const search = document.querySelector('#search');
+const category = document.querySelector('#category');
+if (search && category) {
+  function filterPlaces() {
+    const keyword = search.value.trim().toLowerCase();
+    let count = 0;
+    cards.forEach(card => {
+      const matches = card.textContent.toLowerCase().includes(keyword) && (category.value === 'all' || card.dataset.category === category.value);
+      card.hidden = !matches;
+      if (matches) count++;
+    });
+    document.querySelector('#results').textContent = `${count} attraction${count === 1 ? '' : 's'} found`;
+    document.querySelector('#empty').hidden = count !== 0;
+  }
+  search.addEventListener('input', filterPlaces);
+  category.addEventListener('change', filterPlaces);
+  document.querySelector('#reset').addEventListener('click', () => { search.value = ''; category.value = 'all'; filterPlaces(); search.focus(); });
+}
+// Client-side validation only: no network request is made.
+const form = document.querySelector('#contact-form');
+if (form) form.addEventListener('submit', event => {
+  event.preventDefault();
+  const name = form.elements.namedItem('name');
+  const email = form.elements.namedItem('email');
+  const message = form.elements.namedItem('message');
+  const checks = [[name, name.value.trim() ? '' : 'Enter your name.'], [email, email.value.trim() && email.validity.valid ? '' : 'Enter a valid email address.'], [message, message.value.trim().length >= 10 ? '' : 'Enter at least 10 characters.']];
+  let firstInvalid = null;
+  checks.forEach(([field,error]) => {
+    document.querySelector(`#${field.id}-error`).textContent = error;
+    field.setAttribute('aria-invalid', String(Boolean(error)));
+    if (error && !firstInvalid) firstInvalid = field;
+  });
+  document.querySelector('#form-status').textContent = firstInvalid ? 'Please correct the highlighted fields.' : 'Validation successful. No enquiry was sent.';
+  if (firstInvalid) firstInvalid.focus();
+});
